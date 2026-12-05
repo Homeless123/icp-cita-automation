@@ -7,7 +7,7 @@
   // ---------- I18N ----------
   const I18N = {
     es: {
-      'nav.how': 'Cómo funciona',
+      'nav.how': 'Cómo funciona', 'nav.contribute': 'Aportar tarifa',
       'how.eyebrow': 'Antes de empezar', 'how.title': 'Cómo funciona',
       'how.lead': 'En cuatro pasos: añade tus datos, compara el coste anual estimado, revisa las condiciones y decide sin presión. No necesitas crear una cuenta.',
       'how.s1t': 'Añade tu perfil', 'how.s1': 'Elige país y escribe el consumo anual o el consumo de una factura de tres meses. En España puedes añadir el reparto P1/P2/P3 y la potencia. CUPS es opcional.',
@@ -97,10 +97,10 @@
       'j.l3t': 'Indexada ≠ número único', 'j.l3': 'El pool cambia. Se muestran escenarios bajo/medio/estrés en modo creativo.',
       'j.l4t': 'Bundles con servicios', 'j.l4': 'SVA/seguros se marcan y se excluyen por defecto de la recomendación.',
       'foot.desc': 'Proyecto open-source. Gratis, público y auditable. Hecho para ayudar a tomar decisiones informadas, no para presionar ventas.',
-      'foot.readme': 'README', 'foot.data': 'Dataset ES', 'foot.license': 'Licencia MIT'
+      'foot.contribute': 'Aportar una tarifa', 'foot.readme': 'README', 'foot.data': 'Dataset ES', 'foot.license': 'Licencia MIT'
     },
     en: {
-      'nav.how': 'How it works',
+      'nav.how': 'How it works', 'nav.contribute': 'Submit a tariff',
       'how.eyebrow': 'Before you start', 'how.title': 'How it works',
       'how.lead': 'Four steps: enter your details, compare estimated annual costs, check the terms, and decide without pressure. No account is needed.',
       'how.s1t': 'Add your profile', 'how.s1': 'Choose a country and enter annual use or the consumption from a three-month bill. For Spain, you can add P1/P2/P3 usage and contracted power. CUPS is optional.',
@@ -190,7 +190,7 @@
       'j.l3t': 'Indexed ≠ single number', 'j.l3': 'Pool changes. Low/avg/stress scenarios are shown in creative mode.',
       'j.l4t': 'Service bundles', 'j.l4': 'SVA/insurance are flagged and excluded from recommendation by default.',
       'foot.desc': 'Open-source project. Free, public and auditable. Made to help informed decisions, not to pressure sales.',
-      'foot.readme': 'README', 'foot.data': 'ES dataset', 'foot.license': 'MIT License'
+      'foot.contribute': 'Submit a tariff', 'foot.readme': 'README', 'foot.data': 'ES dataset', 'foot.license': 'MIT License'
     }
   };
 

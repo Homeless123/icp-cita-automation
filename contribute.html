@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Propón una tarifa eléctrica con fuente y condiciones verificables para LuzLibre. No se envían datos automáticamente.">
+  <title>Añadir tarifa · LuzLibre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/contribute.css">
+  <script src="assets/contribute.js" defer></script>
+</head>
+<body>
+  <div class="bg-orb orb-a"></div><div class="bg-orb orb-b"></div><div class="bg-grid"></div>
+  <header class="topbar">
+    <a class="brand contribute-brand" href="index.html" aria-label="LuzLibre home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32" fill="none"><rect width="32" height="32" rx="10" fill="url(#g1)"/><path d="M18.5 6L10 17.5h5.5L13.5 26 22 14.5h-5.5L18.5 6z" fill="#fff"/><defs><linearGradient id="g1" x1="4" y1="4" x2="28" y2="28"><stop stop-color="#16A34A"/><stop offset="1" stop-color="#0EA5A4"/></linearGradient></defs></svg></span>
+      <span><span class="brand-name">LuzLibre</span><span class="brand-tag" data-i18n="brand">Tarifas claras, comunidad abierta</span></span>
+    </a>
+    <div class="topbar-actions">
+      <div class="lang-switch" role="group" aria-label="Language"><button class="lang-btn active" type="button" data-lang="es">ES</button><button class="lang-btn" type="button" data-lang="en">EN</button></div>
+      <a class="ghost-btn" href="index.html" data-i18n="back">Volver al comparador</a>
+    </div>
+  </header>
+  <main class="container contribute-main">
+    <section class="contribute-hero">
+      <p class="eyebrow" data-i18n="eyebrow">Aportación abierta · sin cuenta en LuzLibre</p>
+      <h1 data-i18n="title">Añade una tarifa eléctrica</h1>
+      <p class="contribute-lead" data-i18n="lead">Ayuda a mantener el comparador útil: introduce precios y condiciones publicados por la comercializadora. La propuesta se revisa antes de incorporarla al dataset público.</p>
+      <div class="contribute-steps"><span data-i18n="step1">1. Completa los datos</span><span data-i18n="step2">2. Descarga o copia el JSON</span><span data-i18n="step3">3. Envíalo para revisión</span></div>
+    </section>
+
+    <div class="contribute-layout">
+      <form id="tariffForm" class="card contribute-form">
+        <div class="form-section-title"><span class="section-index">01</span><div><h2 data-i18n="identityTitle">Identificación de la tarifa</h2><p data-i18n="identityDesc">Usa el nombre exacto que aparece en la página oficial.</p></div></div>
+        <div class="form-grid">
+          <label class="field-wrap"><span class="field-label" data-i18n="country">País / mercado</span><select id="country" class="field" required><option value="ES">España (ES)</option><option value="PT">Portugal (PT)</option><option value="DE">Alemania (DE)</option><option value="OTHER">Otro mercado</option></select></label>
+          <label class="field-wrap"><span class="field-label" data-i18n="type">Tipo de tarifa</span><select id="type" class="field" required><option value="fijo" data-i18n="fixed">Precio fijo</option><option value="dh3" data-i18n="time">Por periodos</option><option value="indexada" data-i18n="indexed">Indexada</option><option value="trimestral" data-i18n="quarterly">Revisión trimestral</option></select></label>
+          <label class="field-wrap"><span class="field-label" data-i18n="company">Comercializadora</span><input id="company" class="field" maxlength="100" required placeholder="Ej.: Mi Comercializadora"></label>
+          <label class="field-wrap"><span class="field-label" data-i18n="tariffName">Nombre exacto de la tarifa</span><input id="tariffName" class="field" maxlength="120" required placeholder="Ej.: Plan Hogar 3 periodos"></label>
+          <label class="field-wrap full"><span class="field-label" data-i18n="source">URL oficial de la tarifa</span><input id="source" class="field" type="url" required placeholder="https://..."><span class="field-hint" data-i18n="sourceHint">Preferimos la ficha oficial con precios y condiciones; no enlaces de afiliados.</span></label>
+          <label class="field-wrap"><span class="field-label" data-i18n="date">Fecha de consulta</span><input id="date" class="field" type="date" required></label>
+          <label class="field-wrap"><span class="field-label" data-i18n="email">Email público de atención (opcional)</span><input id="email" class="field" type="email" maxlength="150" placeholder="atencion@empresa.es"></label>
+        </div>
+
+        <div class="form-section-title"><span class="section-index">02</span><div><h2 data-i18n="priceTitle">Precios y condiciones</h2><p data-i18n="priceDesc">Indica precios antes de impuestos. Consulta la ficha oficial y sus unidades.</p></div></div>
+        <h3 class="subhead" data-i18n="energyHeading">Energía · €/kWh</h3>
+        <div class="form-grid three">
+          <label class="field-wrap"><span class="field-label">P1</span><input id="energyP1" class="field" type="number" min="0" step="0.00001" required placeholder="0.15000"></label>
+          <label class="field-wrap"><span class="field-label">P2</span><input id="energyP2" class="field" type="number" min="0" step="0.00001" required placeholder="0.12000"></label>
+          <label class="field-wrap"><span class="field-label">P3</span><input id="energyP3" class="field" type="number" min="0" step="0.00001" required placeholder="0.09000"></label>
+        </div>
+        <p class="field-hint" data-i18n="flatHint">Si la tarifa tiene precio único, repite el mismo precio en P1, P2 y P3.</p>
+        <div class="subhead-row"><h3 class="subhead" data-i18n="powerHeading">Potencia por periodo</h3><label class="unit-select-wrap"><span class="field-label" data-i18n="powerUnitLabel">La fuente indica</span><select id="powerUnit" class="field"><option value="day" data-i18n="unitDay">€/kW/día</option><option value="year" data-i18n="unitYear">€/kW/año</option></select></label></div>
+        <div class="form-grid three">
+          <label class="field-wrap"><span class="field-label">P1</span><input id="powerP1" class="field" type="number" min="0" step="0.00001" required placeholder="0.08000"></label>
+          <label class="field-wrap"><span class="field-label">P2</span><input id="powerP2" class="field" type="number" min="0" step="0.00001" required placeholder="0.02000"></label>
+          <div class="field-hint unit-hint" data-i18n="powerHint">Si no se cobra un periodo, indica 0. Revisa si la fuente publica €/kW/año y conviértelo a €/kW/día antes de enviar.</div>
+        </div>
+        <div class="form-grid">
+          <label class="field-wrap"><span class="field-label" data-i18n="lockin">Permanencia (meses)</span><input id="lockin" class="field" type="number" min="0" max="120" step="1" required value="0"></label>
+          <label class="field-wrap"><span class="field-label" data-i18n="promo">Fin de promoción (opcional)</span><input id="promo" class="field" type="date"></label>
+          <label class="field-wrap"><span class="field-label" data-i18n="notes">Notas y restricciones (opcional)</span><input id="notes" class="field" maxlength="500" placeholder="Condiciones, descuentos, requisitos…"></label>
+          <label class="field-wrap check-wrap"><input id="sva" type="checkbox"><span data-i18n="sva">Incluye servicio adicional, seguro o bundle</span></label>
+        </div>
+
+        <details class="tier-box"><summary data-i18n="tierSummary">¿El precio cambia según el consumo anual?</summary><p class="field-hint" data-i18n="tierHint">Completa los tres campos solo si la tarifa publica un umbral de consumo y precios distintos a cada lado.</p><div class="form-grid three"><label class="field-wrap"><span class="field-label" data-i18n="threshold">Umbral (kWh/año)</span><input id="threshold" class="field" type="number" min="1" step="1" placeholder="4000"></label><label class="field-wrap"><span class="field-label" data-i18n="underPrice">Precio bajo el umbral (€/kWh)</span><input id="underPrice" class="field" type="number" min="0" step="0.00001"></label><label class="field-wrap"><span class="field-label" data-i18n="overPrice">Precio sobre el umbral (€/kWh)</span><input id="overPrice" class="field" type="number" min="0" step="0.00001"></label></div></details>
+
+        <div class="privacy-callout"><strong data-i18n="privacyTitle">Importante: solo información pública de tarifas</strong><p data-i18n="privacy">No introduzcas facturas, CUPS, nombres de clientes, teléfonos ni otros datos personales. El formulario no envía ni guarda nada en un servidor: genera un archivo JSON en tu dispositivo. Una persona revisará la fuente y las condiciones antes de publicar la tarifa.</p></div>
+        <div class="form-actions"><button class="primary-btn" type="submit" data-i18n="generate">Validar y generar propuesta JSON</button><button class="secondary-btn" type="reset" data-i18n="reset">Limpiar formulario</button></div>
+      </form>
+
+      <aside class="contribute-aside">
+        <div class="card review-card"><span class="aside-icon">✓</span><h2 data-i18n="reviewTitle">¿Qué pasa después?</h2><ol><li data-i18n="review1">Valida que la URL sea una fuente oficial y que precios/unidades estén claros.</li><li data-i18n="review2">Comprueba condiciones, fecha, permanencia, promociones y servicios añadidos.</li><li data-i18n="review3">Si está completa, la propuesta se integra en el dataset abierto; si falta algo, se pide una aclaración.</li></ol><p class="micro" data-i18n="reviewNote">Enviar una propuesta no garantiza que aparezca publicada. No se aceptan ofertas sin fuente verificable.</p></div>
+        <div class="card output-card hidden" id="outputCard" aria-live="polite">
+          <span class="eyebrow" data-i18n="ready">Propuesta preparada</span><h2 id="outputTitle" data-i18n="outputTitle">Revísala y envíala</h2>
+          <p data-i18n="outputDesc">Descarga el JSON para conservar una copia; después abre el formulario de GitHub y pega el contenido para que el equipo lo revise.</p>
+          <div class="form-actions vertical"><button class="primary-btn full-width" type="button" id="downloadBtn" data-i18n="download">Descargar JSON</button><button class="secondary-btn full-width" type="button" id="copyBtn" data-i18n="copy">Copiar JSON</button><a class="secondary-btn full-width" id="issueLink" href="https://github.com/Homeless123/icp-cita-automation/issues/new?template=tariff_submission.yml" target="_blank" rel="noopener" data-i18n="issue">Abrir envío en GitHub</a></div>
+          <pre id="jsonPreview" class="json-preview" tabindex="0"></pre>
+        </div>
+      </aside>
+    </div>
+    <footer class="contribute-footer"><span data-i18n="footer">LuzLibre es gratuito y abierto. Las propuestas son públicas y se revisan antes de incorporarse al comparador.</span><a href="https://github.com/Homeless123/icp-cita-automation" target="_blank" rel="noopener">GitHub</a></footer>
+  </main>
+</body>
+</html>

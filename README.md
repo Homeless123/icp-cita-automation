@@ -56,9 +56,12 @@ The annual estimate is computed as `(energy + power + meter rental) × (1 + elec
 ```text
 .
 ├── index.html                      # Main bilingual app (ES/EN)
+├── contribute.html                 # Public tariff proposal form
 ├── assets/
-│   ├── style.css                   # UI styles
-│   └── app.js                      # Calculator, recommender, charts, i18n, email drafts
+│   ├── style.css                   # Shared UI styles
+│   ├── app.js                      # Calculator, recommender, charts, i18n, email drafts
+│   ├── contribute.css              # Contribution-form styles
+│   └── contribute.js               # Local JSON proposal generator
 ├── data/
 │   ├── countries.json              # Country/market configs (taxes, periods, defaults)
 │   └── tariffs.es.json             # Spain reference tariff dataset
@@ -135,10 +138,13 @@ Este proyecto es solo para **información y apoyo a la decisión**. No es asesor
 ## Contributing / Contribuir
 
 Contributions welcome:
-- Add/update tariff datasets with source URLs and extraction dates.
+- Use the public [tariff contribution form](contribute.html) to create a validated JSON proposal in your browser, then submit it for review with the GitHub issue form (a GitHub account is required to submit an issue).
+- Add/update tariff datasets with official source URLs and extraction dates.
 - Add country/market configs.
 - Improve calculator rules, accessibility, i18n, or tests.
 - Report broken sources or pricing-rule edge cases.
+
+The contribution form does not upload or store anything itself. It generates a JSON file locally; a maintainer verifies source, units, date and conditions before changing the public dataset. Never submit customer bills, CUPS, or other personal data.
 
 Please do **not** add phone-based sales flows, auto-contracting, or dark patterns.
 
