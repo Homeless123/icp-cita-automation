@@ -7,6 +7,16 @@
   // ---------- I18N ----------
   const I18N = {
     es: {
+      'nav.how': 'Cómo funciona',
+      'how.eyebrow': 'Antes de empezar', 'how.title': 'Cómo funciona',
+      'how.lead': 'En cuatro pasos: añade tus datos, compara el coste anual estimado, revisa las condiciones y decide sin presión. No necesitas crear una cuenta.',
+      'how.s1t': 'Añade tu perfil', 'how.s1': 'Elige país y escribe el consumo anual o el consumo de una factura de tres meses. En España puedes añadir el reparto P1/P2/P3 y la potencia. CUPS es opcional.',
+      'how.s2t': 'Calcula y compara', 'how.s2': 'La herramienta estima energía, potencia, contador e impuestos con los parámetros visibles. Ordena las tarifas del dataset por coste anual estimado.',
+      'how.s3t': 'Comprueba condiciones', 'how.s3': 'Abre la fuente de cada precio y revisa permanencia, promociones, servicios añadidos y reglas de consumo. Los precios son referencias, no ofertas en tiempo real.',
+      'how.s4t': 'Prueba escenarios', 'how.s4': 'En el Laboratorio cambia consumo, autoconsumo solar o potencia. Las tarifas indexadas muestran escenarios; el email solo se prepara como borrador para que tú lo revises.',
+      'how.mathEyebrow': 'Cálculo transparente', 'how.mathTitle': 'Qué suma la estimación',
+      'how.mathBody': 'Energía por periodos + potencia contratada × días + alquiler del contador. Después se aplican los impuestos configurados para el mercado. Si solo introduces una factura trimestral, el consumo se anualiza ×4 y se marca como aproximación.',
+      'how.privacy': 'Tus entradas se procesan en este navegador y no se suben a un servidor de LuzLibre. Al recargar, los datos no se conservan. Confirma siempre el precio final con la comercializadora.',
       'brand.tag': 'Comparador eléctrico abierto · gratuito · sin teléfonos',
       'nav.email': 'Email', 'nav.github': 'GitHub',
       'hero.eyebrow': 'Herramienta pública para decidir con calma',
@@ -90,6 +100,16 @@
       'foot.readme': 'README', 'foot.data': 'Dataset ES', 'foot.license': 'Licencia MIT'
     },
     en: {
+      'nav.how': 'How it works',
+      'how.eyebrow': 'Before you start', 'how.title': 'How it works',
+      'how.lead': 'Four steps: enter your details, compare estimated annual costs, check the terms, and decide without pressure. No account is needed.',
+      'how.s1t': 'Add your profile', 'how.s1': 'Choose a country and enter annual use or the consumption from a three-month bill. For Spain, you can add P1/P2/P3 usage and contracted power. CUPS is optional.',
+      'how.s2t': 'Calculate and compare', 'how.s2': 'The tool estimates energy, power, meter rental and taxes using the visible inputs. It ranks the dataset tariffs by estimated annual cost.',
+      'how.s3t': 'Check the terms', 'how.s3': 'Open each price source and review lock-in, promotions, add-on services and consumption rules. Prices are references, not live offers.',
+      'how.s4t': 'Try scenarios', 'how.s4': 'Use the Lab to change consumption, solar self-consumption or power. Indexed tariffs show scenarios; email is only prepared as a draft for you to review.',
+      'how.mathEyebrow': 'Transparent calculation', 'how.mathTitle': 'What the estimate adds up',
+      'how.mathBody': 'Energy by time period + contracted power × days + meter rental. Configured market taxes are then applied. If you enter only a three-month bill, consumption is annualized ×4 and treated as an approximation.',
+      'how.privacy': 'Your inputs are processed in this browser and are not uploaded to a LuzLibre server. They are not retained after a reload. Always confirm the final price with the retailer.',
       'brand.tag': 'Open electricity comparator · free · no phone calls',
       'nav.email': 'Email', 'nav.github': 'GitHub',
       'hero.eyebrow': 'A public tool for calm decisions',

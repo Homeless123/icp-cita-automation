@@ -112,6 +112,16 @@ body {
 .stat-value.saving { color: var(--accent); }
 .panel-foot { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.88rem; color: var(--muted); line-height: 1.5; }
 
+.how-section { padding-top: 28px; }
+.how-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.how-card { min-height: 210px; padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.how-number { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 32px; margin-bottom: 16px; border-radius: 9px; background: var(--accent-soft); color: #166534; font: 700 0.78rem var(--mono); }
+.how-card h3, .how-math h3 { margin: 0 0 8px; font-size: 1rem; }
+.how-card p, .how-math p { margin: 0; color: var(--muted); font-size: 0.88rem; line-height: 1.65; }
+.how-math { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 24px; margin-top: 18px; padding: 24px; }
+.how-math .eyebrow { margin-bottom: 6px; }
+.formula { max-width: 380px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2); color: #166534; font: 500 0.82rem/1.7 var(--mono); white-space: normal; }
+.how-privacy { margin: 14px 2px 0; color: var(--muted); font-size: 0.8rem; }
 .section-head { display: flex; justify-content: space-between; gap: 24px; align-items: flex-end; margin-bottom: 28px; flex-wrap: wrap; }
 .section-head h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); margin: 0 0 8px; letter-spacing: -0.03em; line-height: 1.15; }
 .section-lead { color: var(--muted); margin: 0; max-width: 70ch; }
@@ -259,12 +269,14 @@ textarea.field { resize: vertical; min-height: 80px; }
 
 @media (max-width: 1020px) {
   .card-grid.three { grid-template-columns: 1fr 1fr; }
+  .how-grid { grid-template-columns: 1fr 1fr; }
   .journey-grid { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; padding-top: 40px; }
   .card-grid.two, .verdict-card { grid-template-columns: 1fr; }
   .card-grid.three { grid-template-columns: 1fr; }
+  .how-math { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
   .container { width: min(1200px, calc(100% - 28px)); }
@@ -272,7 +284,7 @@ textarea.field { resize: vertical; min-height: 80px; }
   .brand-tag { display: none; }
   .form-grid { grid-template-columns: 1fr; }
   .field-wrap.full { grid-column: auto; }
-  .journey-grid { grid-template-columns: 1fr 1fr; }
+  .journey-grid, .how-grid { grid-template-columns: 1fr; }
   .lessons-grid { grid-template-columns: 1fr; }
   .footer { flex-direction: column; }
   .stat-grid { grid-template-columns: 1fr 1fr; }

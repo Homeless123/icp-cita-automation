@@ -38,8 +38,18 @@ python3 -m http.server 8080
 # then open http://localhost:8080
 ```
 
-### Option C: GitHub Pages
-Publish the repository root with GitHub Pages. The app is fully static.
+### Option C: Publish the website with GitHub Pages
+The app is a static website; it does not need a backend or paid hosting. In the GitHub repository, open **Settings → Pages**, choose **Deploy from a branch**, select `arena/83ca82a1-icp-cita-automation` and `/ (root)`, then save. GitHub will show the public URL and build status in that Pages panel. The first deployment can take a few minutes.
+
+## How the comparison works / Cómo funciona
+
+1. Choose a country/market and enter annual kWh, or enter kWh from a three-month bill (that consumption is annualized ×4, so it is only an approximation). For Spain, enter P1/P2/P3 split and contracted power if you know them; otherwise the configured defaults are used. CUPS is optional and only appears in the email draft.
+2. Press **Calculate and compare**. The app uses each tariff's energy prices, power prices, configured meter charge, and tax inputs to estimate an annual cost. It applies consumption-tier rules where supplied and ranks the tariff dataset for your profile.
+3. Review each tariff's source link, extraction date, permanence, promotions, service bundles, and warnings. The dataset is a reference snapshot, **not a live price feed**. Confirm the current price and terms with the provider before switching.
+4. Use the Scenario Lab to try consumption changes, solar self-consumption, contracted-power changes, and low/average/stress cases for indexed tariffs. These are what-if estimates, not guaranteed savings.
+5. If you want to contact a provider, the email desk prepares a draft. Nothing is sent automatically and no contract is started.
+
+The annual estimate is computed as `(energy + power + meter rental) × (1 + electricity tax) × (1 + VAT)`. It is a comparison model, not a complete reconstruction of every bill adjustment or regulated charge. Your profile stays in the browser; the app does not upload it to a LuzLibre server.
 
 ## Project structure / Estructura
 
